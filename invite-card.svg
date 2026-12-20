@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2f7"/><stop offset="0.55" stop-color="#ffe0ec"/><stop offset="1" stop-color="#f3d9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+  <circle cx="930" cy="170" r="300" fill="#ff9ec4" opacity="0.45"/>
+  <circle cx="110" cy="1280" r="280" fill="#ffc2d9" opacity="0.55"/>
+  <rect x="340" y="110" width="400" height="75" rx="38" fill="#ffffff" opacity="0.75" stroke="#f0a0c3" stroke-width="2"/>
+  <text x="540" y="160" text-anchor="middle" font-size="38" font-weight="bold" fill="#b9467d">Muse 邀请</text>
+  <text x="540" y="340" text-anchor="middle" font-size="96" font-weight="bold" fill="#5f234b">你的个人</text>
+  <text x="540" y="460" text-anchor="middle" font-size="96" font-weight="bold" fill="#5f234b">AI 智能体</text>
+  <text x="540" y="550" text-anchor="middle" font-size="40" fill="#965578">不只是聊天，而是真正动手办事</text>
+  <text x="540" y="605" text-anchor="middle" font-size="36" fill="#af7396">查资料 · 做分析 · 管日程 · 订机票酒店</text>
+  <rect x="110" y="680" width="860" height="220" rx="36" fill="#ffffff" opacity="0.92"/>
+  <text x="540" y="755" text-anchor="middle" font-size="38" fill="#aa648c">双方各得</text>
+  <text x="540" y="855" text-anchor="middle" font-size="86" font-weight="bold" fill="#d72d78">10 亿 token</text>
+  <rect x="110" y="960" width="860" height="200" rx="36" fill="#ffffff" opacity="0.65" stroke="#f08cba" stroke-width="3"/>
+  <text x="540" y="1025" text-anchor="middle" font-size="34" fill="#b45f8c">邀 请 码</text>
+  <text x="540" y="1125" text-anchor="middle" font-size="92" font-weight="bold" letter-spacing="18" fill="#c8236e">JPVFGP</text>
+  <text x="540" y="1265" text-anchor="middle" font-size="42" font-weight="bold" fill="#cd3c7d">加入后 48 小时内兑换</text>
+  <text x="540" y="1325" text-anchor="middle" font-size="36" fill="#9b5a7d">设置 &gt; Redeem referral code</text>
+  <text x="540" y="1395" text-anchor="middle" font-size="30" fill="#b982a0">来自 bruce 的邀请</text>
+</svg>
