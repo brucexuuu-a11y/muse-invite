@@ -29,3 +29,13 @@ Muse is a personal AI agent that actually gets things done: research, data analy
 ---
 
 来自 bruce 的邀请 · 名额有限，先到先得
+
+---
+
+## Owen 的邀请 / Owen's Invite
+
+![Owen 的 Muse 邀请卡片](owen-invite-card.jpg)
+
+邀请码 / Invite code: `UATFUM`
+
+在加入 Muse 后的 **48 小时内**，打开 **设置 > Redeem referral code**，输入 `UATFUM`，双方各得 **10 亿 Muse token**。加入：https://muse.ai/join
